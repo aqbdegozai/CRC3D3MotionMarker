@@ -29,4 +29,4 @@ PNG はプラグイン内の `Markers` フォルダーに入れます。等倍�
 
 ---
 
-[aqbdegozai のプラグイン一覧](https://github.com/aqbdegozai?tab=repositories)
+[aqbdegozai のプラグイン一覧](https://github.com/aqbdegozai/COM3D2_5_StudioAssist/blob/main/PLUGINS.md)
